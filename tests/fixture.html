@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>Web K • 离线测试</title>
+<style>
+  * { box-sizing:border-box }
+  body { background:#d9e5da; font: 15px/1.5 system-ui, "Microsoft YaHei", sans-serif; padding:50px; margin:0; color:#27384a; }
+  .bubble { border-radius:17px; width:355px; padding:6px 6px 1px; background:white; }
+  .bubble-content-wrapper { display:grid; gap:4px; grid-template-columns:1fr 1fr; border-radius:12px; overflow:hidden; }
+  .grouped-item { background:#6498a8; color:white; font:600 17px system-ui; height:94px; border:none; }
+  #first { grid-row:span 2; height:auto; background:#43847c }
+  #middle { background:#33668e }
+  .caption { grid-column:span 2; padding:8px }
+  .bubble.second, .bubble.third { display:flex; margin-top:10px; padding:6px; gap:4px }
+  .second button, .third button { height:52px; border:0; flex:1; border-radius:10px; background:#516f9a; color:white; font:600 16px system-ui }
+  .third button { background:#386951 }
+  .selection-container { position:fixed; bottom:9px; display:flex; background:white; padding:6px; border-radius:16px }
+  .chat-input-plate-button { font:600 14px system-ui; border:none; background:transparent; padding:5px 16px }
+  .btn-menu-overlay { position:fixed; inset:0; z-index:4 }
+  .btn-menu { position:absolute; z-index:5; padding:6px; background:#fff; border-radius:14px; box-shadow:0 4px 16px #153b4e25; top:140px; left:300px }
+  .btn-menu-item { border-radius:9px; display:flex; padding:8px 12px; align-items:center; cursor:pointer; outline-offset:-2px }
+  .btn-menu-item:hover { background:#e1eff8; color:#135f94 }
+  .btn-menu-item-icon { display:flex; width:1.4rem; justify-content:center; margin-right:13px }
+  .btn-menu-item-text { white-space:nowrap }
+  .media-viewer-whole { position:fixed; inset:0; background:#151921; display:grid; place-items:center }
+  .media-viewer-mover { width:480px; height:300px; display:grid; place-items:center; border-radius:16px; background:#33668e; color:white; font-size:20px }
+</style>
+<div class="bubble" data-peer-id="101" data-mid="13">
+  <div class="bubble-content-wrapper">
+    <button class="grouped-item" id="first" data-mid="11">图片 01</button>
+    <button class="grouped-item" id="middle" data-mid="12">视频 02</button>
+    <button class="grouped-item" id="last" data-mid="13">图片 03</button>
+    <div class="caption">离线测试相册</div>
+  </div>
+</div>
+<script src="./fixture.js"></script>
+</html>
